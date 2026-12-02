@@ -4,6 +4,12 @@
 
 ## English
 
+### 0.3.22
+- Scan the library for each sample's start and tail notes; hover over a sample or Tune to see them.
+- Auto Tune adjusts samples to the nearest selected note. Auto Phase takes Tune into account.
+- SHAPE adjusts attack and sustain level and pitch. Right-click it to bypass the settings.
+- Mute and Solo now share a button row. Selected channels can switch EQ together.
+
 ### 0.3.21
 - Library scanning and Match Stop respond more reliably with large folders.
 - Drag Pitch or Tune by semitones. Hold Alt/Option for smooth adjustment or Shift for fine smooth adjustment.
@@ -201,6 +207,12 @@
 - First release.
 
 ## Русский
+
+### 0.3.22
+- Сканирование библиотеки определяет ноты начала и затухания. Наведите курсор на сэмпл или Tune, чтобы увидеть их.
+- Auto Tune настраивает сэмплы к ближайшей выбранной ноте. Auto Phase учитывает Tune.
+- SHAPE регулирует громкость и высоту атаки и сустейна. Правый клик отключает обработку с сохранением настроек.
+- Кнопки M и S расположены в одной строке. EQ выделенных каналов можно включать и выключать вместе.
 
 ### 0.3.21
 - Сканирование библиотеки и остановка подбора надёжнее работают с большими папками.

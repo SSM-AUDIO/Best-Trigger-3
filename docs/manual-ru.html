@@ -40,7 +40,7 @@
 <header class="top">
   <h1>BEST TRIGGER 3</h1>
   <div class="sub">Руководство пользователя</div>
-  <div class="ver">Версия 0.3.21 · VST3 · Windows 10/11 · macOS · <a href="manual-en.html">English version</a> · <a href="https://ssm-audio.github.io/Best-Trigger-3/download.html">Скачать</a> · <a href="https://ssm-audio.github.io/Best-Trigger-3/payment.html">Купить</a> · <a href="https://www.youtube.com/@SSM-AUDIO">Видеоуроки</a></div>
+  <div class="ver">Версия 0.3.22 · VST3 · Windows 10/11 · macOS · <a href="manual-en.html">English version</a> · <a href="https://ssm-audio.github.io/Best-Trigger-3/download.html">Скачать</a> · <a href="https://ssm-audio.github.io/Best-Trigger-3/payment.html">Купить</a> · <a href="https://www.youtube.com/@SSM-AUDIO">Видеоуроки</a></div>
 </header>
 <main>
 
@@ -125,7 +125,7 @@
   <tr><td><b>Осциллограф</b></td><td>Три вида, у каждого своя кнопка в правом нижнем углу осциллографа (подробнее <a href="#scope">ниже</a>): <b>Timeline</b>, <b>Phase</b> и <b>Spectrum</b>. Рядом <b>Hold</b> замораживает картинку. Зелёная полоса <b>TEST</b> справа — тестовый удар: выше щелчок — сильнее удар.</td></tr>
   <tr><td><b>Low Cut / High Cut</b></td><td>Фильтры только для детектора; звук не меняется. Low Cut на 20 Гц и High Cut на 20000 Гц выключены; оба проходят весь диапазон, от 20 Гц до 20 кГц.</td><td>выкл.</td></tr>
   <tr><td><b>Каналы</b></td><td><b>Original</b> и <b>Smp 1–6</b>: галочка графика, фейдер, <b>M</b>, <b>S</b>, <b>Ø</b>, <b>ENV</b>, <b>EQ</b>, <b>Pan</b>, <b>Tune</b> и плашка с именем сэмпла (у Original есть <b>EQ</b>). <b>Alt + щелчок</b> (<b>Opt</b> на Mac) по ручке <b>Pan</b> включает у этого сэмпла <b>моно</b> (надпись меняется на <b>Mono</b>); тот же щелчок возвращает как было.</td></tr>
-  <tr><td><b>Правая панель</b></td><td><b>Full Auto</b>, <b>Auto Threshold</b>, <b>Auto Phase</b>, <b>Auto menu</b> (меню остальных авто-инструментов), <b>REC MIDI</b>, <b>Browser</b>, <b>Reset phase</b> (все сдвиги и полярность в ноль), <b>Clear samples</b>, а под ней кнопка <b>лицензии</b> (сколько дней триала осталось, активация).</td></tr>
+  <tr><td><b>Правая панель</b></td><td><b>Full Auto</b>, <b>Auto Threshold</b>, <b>Auto Phase</b>, <b>Auto Tune</b>, <b>Auto menu</b> (меню остальных авто-инструментов), <b>REC MIDI</b>, <b>Browser</b>, <b>Reset phase</b> (все сдвиги и полярность в ноль), <b>Clear samples</b>, а под ней кнопка <b>лицензии</b> (сколько дней триала осталось, активация).</td></tr>
   <tr><td><b>Шапка</b></td><td>Клик по лого: сайт. По названию: <b>About</b> (версия, лицензия, проверка обновлений, мануал, Telegram). По номеру версии: список изменений.</td></tr>
   <tr><td><b>Выходы</b></td><td><b>Output</b> несёт всё. Есть ещё 7 стерео-выходов: <b>Original</b> и <b>Smp 1 … Smp 6</b>. Нажмите <b>OUT</b> у канала, чтобы отправить его на свой выход (из основного Output он уйдёт), и выведите этот выход на дорожку в DAW. В REAPER: правый щелчок по имени плагина в цепочке FX → <b>Build multichannel routing for output of selected FX</b>.</td></tr>
 </table>
@@ -178,6 +178,8 @@
 <div class="tip"><b>Совет.</b> Если в дорожку сильно попадают другие барабаны, поставьте гейт перед Best Trigger.</div>
 
 <h1 id="samples">7. Сэмплы и микшер</h1>
+<p><b>SHAPE:</b> регулирует громкость атаки и сустейна, Start Pitch и Tail Pitch. Правый клик по SHAPE отключает и включает обработку. Tune меняет высоту и длительность всего сэмпла.</p>
+
 <p>На каждый удар играют сразу все загруженные сэмплы.</p>
 <ul>
   <li>Перетащите файл на плашку или щёлкните плашку правой кнопкой: <b>Load sample or .bt3 file…</b>, <b>Load folder (multisample)…</b>, <b>Save multisample file (.bt3)…</b>, <b>Copy sample</b> и <b>Paste sample</b> (тот же сэмпл в другой канал), <b>Copy channel settings</b> и <b>Paste channel settings</b> (все числа канала, фейдер, pan, EQ и остальное, на другой канал; сэмпл и OUT остаются), <b>Rename…</b> (имя на плашке; сохраняется в проекте), <b>Copy sample name</b> (имя с расширением в буфер обмена), <b>Clear sample</b>. WAV, AIFF, FLAC.</li>
@@ -212,6 +214,8 @@
 <p>Сохранить мультисэмпл одним файлом <code>.bt3</code>: правый щелчок по плашке → <b>Save multisample file (.bt3)…</b>.</p>
 
 <h1 id="library">9. Библиотека и браузер</h1>
+<p>Нажмите <b>Scan notes</b>, чтобы просканировать библиотеку. Start и Tail показывают приблизительные резонансы; прочерк означает, что нота не определена. Наведите курсор на плашку сэмпла или Tune, чтобы увидеть результат.</p>
+
 <ul>
   <li><b>Папка библиотеки:</b> шестерёнка → <b>Sample library</b>. По умолчанию <code>Documents\SSM-Audio\Best Trigger 3\Library</code>.</li>
   <li><b>Match</b> (правая панель; экспериментальная функция; в 14-дневном триале можно искать и слушать ответы, но положить ответ в микшер и увидеть его семплы можно только с лицензионным ключом): нажмите <b>Match</b>, бросьте на осциллограф один удар-референс (аудиофайл или удар, который ваш DAW позволяет вытащить файлом; щелчок по зоне открывает выбор файла) и задайте <b>Library</b>, <b>Drum</b> (Kick, Snare, Tom или без фильтра), наибольшее число <b>семплов</b> (от 1 до 6), <b>Mid</b> или <b>Stereo</b>, <b>диапазон</b>, <b>Tune</b>, <b>Top</b> и <b>Time limit</b>. Нажмите <b>Start</b>; <b>Stop</b> останавливает поиск и оставляет найденное. У каждого ответа показано, сколько он объясняет от референса (всё, <b>Body</b>, <b>Top</b>), и есть кнопки: <b>▶</b> играет его (в триале только это; ответы называются «Answer 1, 2 …»), <b>Apply</b> кладёт его в микшер (каналы заменяются; один <b>Undo</b> возвращает всё), <b>Top / Body</b> показывает те же семплы с уровнями, подогнанными по-другому, <b>i</b> перечисляет семплы с уровнями и сдвигами (в триале недоступно). Когда ответ в микшере, виды <b>Phase</b> и <b>Spectrum</b> показывают его против референса. <b>Cache</b> (меню) один раз читает вашу библиотеку, чтобы поиск начинался сразу; запускайте его снова, когда добавите семплы. Нажмите <b>Match</b> ещё раз, чтобы вернуться к микшеру.</li>
@@ -237,7 +241,8 @@
 <table>
   <tr><th style="width:230px">Кнопка / пункт меню</th><th>Что делает</th></tr>
   <tr><td><b>Full Auto</b> (кнопка)</td><td>Ставит Threshold, Retrigger, Sensitivity и Input и выравнивает фазу каждого сэмпла.</td></tr>
-  <tr><td><b>Auto Phase</b> (кнопка)</td><td>Находит Offset и Ø каждого сэмпла.</td></tr>
+  <tr><td><b>Auto Phase</b> (кнопка)</td><td>Находит Offset и Ø каждого сэмпла с учётом Tune.</td></tr>
+  <tr><td><b>Auto Tune</b> (кнопка)</td><td>Выберите ноту: плагин настроит сэмплы к ближайшей её октаве. Сэмплы без актуального результата Start пропускаются.</td></tr>
   <tr><td><b>Phase detection wide range / Phase detection narrow range (best in 99%)</b></td><td>По чему измеряется фаза: wide range — весь сигнал, narrow range — только бас. Узкий диапазон — лучший выбор в 99 % случаев.</td></tr>
   <tr><td><b>Track phase on every hit</b></td><td>Включает или выключает слежение за фазой.</td></tr>
   <tr><td><b>Match samples to the original</b></td><td>Подбирает уровни сэмплов по громкости оригинала.</td></tr>
@@ -294,7 +299,7 @@
 <p>Плагин использует фреймворк JUCE, TweetNaCl и метод из проекта tci2wav (MIT). Тексты лицензий: <a href="https://github.com/SSM-AUDIO/Best-Trigger-3/blob/main/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>. VST — торговая марка Steinberg Media Technologies GmbH.</p>
 <footer>
   <b>© 2026 SSM-Audio. Все права защищены.</b><br>
-  Best Trigger 3 · версия 0.3.21
+  Best Trigger 3 · версия 0.3.22
 </footer>
 </main>
 </body>
