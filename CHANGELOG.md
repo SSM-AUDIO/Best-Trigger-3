@@ -4,6 +4,12 @@
 
 ## English
 
+### 0.3.23
+- Search the sample library by scanned starting note, such as `F#`. Add a sample name to narrow the results; add an octave to match one exact note.
+- Right-click a sample name to reverse it. Browser preview switches to the newly selected sample and has a Stop button.
+- When a sample is loaded, the two closest bell EQ bands move to its detected start and tail resonances.
+- Double-click the bottom-right resize corner to return the interface to 100%.
+
 ### 0.3.22
 - Scan the library for each sample's start and tail notes; hover over a sample or Tune to see them.
 - Auto Tune adjusts samples to the nearest selected note. Auto Phase takes Tune into account.
@@ -207,6 +213,12 @@
 - First release.
 
 ## Русский
+
+### 0.3.23
+- Ищите сэмплы по просканированной стартовой ноте, например `F#`. Добавьте часть имени, чтобы сузить список; укажите октаву для точного совпадения.
+- Правый щелчок по названию сэмпла включает реверс. Прослушивание в Browser переключается на новый файл; добавлена кнопка Stop.
+- При загрузке сэмпла две ближайшие колоколообразные полосы EQ настраиваются на найденные резонансы начала и затухания.
+- Двойной щелчок по уголку изменения размера возвращает масштаб интерфейса к 100%.
 
 ### 0.3.22
 - Сканирование библиотеки определяет ноты начала и затухания. Наведите курсор на сэмпл или Tune, чтобы увидеть их.
