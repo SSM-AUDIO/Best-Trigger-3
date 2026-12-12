@@ -1,5 +1,5 @@
 {
-  "version": "0.3.23",
+  "version": "0.3.24",
   "url": "https://ssm-audio.github.io/Best-Trigger-3/download.html",
-  "notes": "Search the sample library by scanned starting note, such as F#. Add a sample name to narrow the results; add an octave to match one exact note.\nRight-click a sample name to reverse it. Browser preview switches to the newly selected sample and has a Stop button.\nWhen a sample is loaded, the two closest bell EQ bands move to its detected start and tail resonances.\nDouble-click the bottom-right resize corner to return the interface to 100%."
+  "notes": "Pitch-guided match is enabled by default. With Tune on, Match tries tuning samples toward the reference’s starting resonance. Clear the checkbox to use the previous search."
 }
