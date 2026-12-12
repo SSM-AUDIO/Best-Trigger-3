@@ -4,6 +4,9 @@
 
 ## English
 
+### 0.3.24
+- Pitch-guided match is enabled by default. With Tune on, Match tries tuning samples toward the reference’s starting resonance. Clear the checkbox to use the previous search.
+
 ### 0.3.23
 - Search the sample library by scanned starting note, such as `F#`. Add a sample name to narrow the results; add an octave to match one exact note.
 - Right-click a sample name to reverse it. Browser preview switches to the newly selected sample and has a Stop button.
@@ -213,6 +216,9 @@
 - First release.
 
 ## Русский
+
+### 0.3.24
+- Pitch-guided match включён по умолчанию. При включённом Tune плагин пробует настроить сэмплы по стартовому резонансу эталона. Снимите галочку, чтобы вернуться к прежнему поиску.
 
 ### 0.3.23
 - Ищите сэмплы по просканированной стартовой ноте, например `F#`. Добавьте часть имени, чтобы сузить список; укажите октаву для точного совпадения.
