@@ -4,6 +4,9 @@
 
 ## English
 
+### 0.3.25
+- Fixed duplicate MIDI items when dragging one recording into a DAW. MIDI export now keeps velocity differences between hits above the Input level.
+
 ### 0.3.24
 - Pitch-guided match is enabled by default. With Tune on, Match tries tuning samples toward the reference’s starting resonance. Clear the checkbox to use the previous search.
 
@@ -216,6 +219,9 @@
 - First release.
 
 ## Русский
+
+### 0.3.25
+- Исправлено появление дубликатов при перетаскивании MIDI в DAW. Экспорт MIDI сохраняет разницу в velocity между ударами громче уровня Input.
 
 ### 0.3.24
 - Pitch-guided match включён по умолчанию. При включённом Tune плагин пробует настроить сэмплы по стартовому резонансу эталона. Снимите галочку, чтобы вернуться к прежнему поиску.
