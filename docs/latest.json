@@ -1,5 +1,5 @@
 {
-  "version": "0.3.24",
+  "version": "0.3.25",
   "url": "https://ssm-audio.github.io/Best-Trigger-3/download.html",
-  "notes": "Pitch-guided match is enabled by default. With Tune on, Match tries tuning samples toward the reference’s starting resonance. Clear the checkbox to use the previous search."
+  "notes": "Fixed duplicate MIDI items when dragging one recording into a DAW. MIDI export now keeps velocity differences between hits above the Input level."
 }
