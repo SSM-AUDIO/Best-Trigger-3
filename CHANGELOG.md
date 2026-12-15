@@ -4,6 +4,12 @@
 
 ## English
 
+### 0.3.26
+- Added a Master fader and EQ before Out. MST routes all channels to the main output; switching back restores separate outputs.
+- Low and high shelves switch to Bell with Q adjustment. Both bands cover 20 Hz–20 kHz.
+- EQ frequency and gain support hundredths. The EQ window stays open when reopening the plugin interface.
+- Folder search limits results to the selected library folder and its subfolders.
+
 ### 0.3.25
 - Fixed duplicate MIDI items when dragging one recording into a DAW. MIDI export now keeps velocity differences between hits above the Input level.
 
@@ -219,6 +225,12 @@
 - First release.
 
 ## Русский
+
+### 0.3.26
+- Добавлены мастер-фейдер и EQ перед Out. MST направляет все каналы на общий выход, повторное нажатие восстанавливает отдельные выходы.
+- Полочные полосы переключаются в Bell с регулировкой Q. Обе полосы работают от 20 Гц до 20 кГц.
+- Частота и Gain EQ поддерживают сотые. Открытый EQ восстанавливается при повторном открытии интерфейса.
+- Галочка Folder ограничивает поиск выбранной папкой библиотеки и её вложенными папками.
 
 ### 0.3.25
 - Исправлено появление дубликатов при перетаскивании MIDI в DAW. Экспорт MIDI сохраняет разницу в velocity между ударами громче уровня Input.
