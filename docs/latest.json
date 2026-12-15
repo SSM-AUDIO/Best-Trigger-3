@@ -1,5 +1,5 @@
 {
-  "version": "0.3.25",
+  "version": "0.3.26",
   "url": "https://ssm-audio.github.io/Best-Trigger-3/download.html",
-  "notes": "Fixed duplicate MIDI items when dragging one recording into a DAW. MIDI export now keeps velocity differences between hits above the Input level."
+  "notes": "Added a Master fader and EQ before Out. MST routes all channels to the main output; switching back restores separate outputs.\nLow and high shelves switch to Bell with Q adjustment. Both bands cover 20 Hz–20 kHz.\nEQ frequency and gain support hundredths. The EQ window stays open when reopening the plugin interface.\nFolder search limits results to the selected library folder and its subfolders."
 }
